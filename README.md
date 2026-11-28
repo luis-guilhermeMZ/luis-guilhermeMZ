@@ -4,7 +4,7 @@
 
 Estudante de Fortaleza, CE 🇧🇷, aprendendo programação na prática.
 
-- 🔭 Trabalhando no **Just Say**, um assistente por voz para Android
+- 🔭 Trabalhando no **Rotina**, um app de controle financeiro para Android
 - 🌱 Aprendendo Flutter, Python e JavaScript
 - 💬 Pergunte-me sobre o que estou construindo
 
